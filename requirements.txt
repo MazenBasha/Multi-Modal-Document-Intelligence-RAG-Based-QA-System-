@@ -1,0 +1,9 @@
+streamlit>=1.32
+PyMuPDF>=1.23
+pillow>=10
+torch
+transformers>=4.45
+colpali-engine>=0.3.0
+python-dotenv>=1.0
+openai>=1.0
+tqdm>=4.66
